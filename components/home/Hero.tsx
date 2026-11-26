@@ -136,14 +136,14 @@ export default function Hero() {
 
             {/* RIGHT COLUMN: Doctor Portrait Positioned Downward so Complete Hair and Top of Head Are Clearly Visible */}
             <div className="col-span-6 xs:col-span-6 relative flex items-end justify-center overflow-visible">
-              <div className="relative w-full flex items-end justify-center overflow-visible pt-3 xs:pt-4">
+              <div className="relative w-full flex items-end justify-center overflow-visible pt-5 xs:pt-6">
                 {/* Soft natural radial glow behind head & shoulders */}
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.7)_0%,rgba(233,218,249,0)_72%)] pointer-events-none" />
 
                 <img
                   src="/images/dr-bharat-vishnu-reddy-headroom.png"
                   alt="Dr. Bharat Vishnu Reddy - Consultant Neurologist"
-                  className="relative z-10 w-auto max-w-full h-auto max-h-[260px] xs:max-h-[285px] sm:max-h-[305px] object-contain object-bottom translate-y-1.5 xs:translate-y-2 select-none pointer-events-none transition-all drop-shadow-[0_10px_22px_rgba(117,66,138,0.22)]"
+                  className="relative z-10 w-auto max-w-full h-auto max-h-[260px] xs:max-h-[285px] sm:max-h-[305px] object-contain object-bottom translate-y-3 xs:translate-y-4 select-none pointer-events-none transition-all drop-shadow-[0_10px_22px_rgba(117,66,138,0.22)]"
                 />
               </div>
             </div>

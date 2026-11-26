@@ -105,12 +105,12 @@ export default function Hero() {
 
       {/* =========================================================================
           MOBILE HERO (md:hidden) – TEXT ON LEFT, DOCTOR ON RIGHT (NO BOX CONTAINER)
-          Doctor naturally blended with background without any disalignment
+          Doctor naturally blended with background without any disalignment or clipping
           ========================================================================= */}
       <section className="md:hidden relative bg-[#E9DAF9] border-b border-[#D8C2F0] overflow-hidden pt-[68px] sm:pt-[76px] pb-6">
         
         {/* UPPER HERO: TEXT ON LEFT (6 COLS), DOCTOR ON RIGHT (6 COLS, UNBOXED & PROMINENT) */}
-        <div className="px-4 pt-1 pb-0">
+        <div className="px-4 pt-2 pb-0">
           <div className="grid grid-cols-12 gap-1.5 sm:gap-2 items-end">
             
             {/* LEFT COLUMN: Welcome Badge & Main Heading */}
@@ -134,16 +134,16 @@ export default function Hero() {
               </h1>
             </div>
 
-            {/* RIGHT COLUMN: Doctor Portrait Prominently Enlarged, Clear & Naturally Blended (NO BOX/CONTAINER) */}
+            {/* RIGHT COLUMN: Doctor Portrait Prominently Enlarged, Complete Hair, Head & Stethoscope Visible without Any Cropping */}
             <div className="col-span-6 xs:col-span-6 relative flex items-end justify-center overflow-visible">
-              <div className="relative w-full flex items-end justify-center">
+              <div className="relative w-full flex items-end justify-center overflow-visible">
                 {/* Soft natural radial glow behind head & shoulders */}
-                <div className="absolute inset-0 -top-3 bg-[radial-gradient(circle_at_50%_40%,rgba(255,255,255,0.7)_0%,rgba(233,218,249,0)_72%)] pointer-events-none" />
+                <div className="absolute inset-0 -top-4 bg-[radial-gradient(circle_at_50%_45%,rgba(255,255,255,0.7)_0%,rgba(233,218,249,0)_72%)] pointer-events-none" />
                 
                 <img
-                  src="/images/dr-bharat-vishnu-reddy-cutout-raw.png"
+                  src="/images/dr-bharat-vishnu-reddy-headroom.png"
                   alt="Dr. Bharat Vishnu Reddy - Consultant Neurologist"
-                  className="relative z-10 w-full max-w-[215px] xs:max-w-[235px] sm:max-w-[250px] h-auto max-h-[280px] xs:max-h-[300px] object-contain object-bottom drop-shadow-[0_10px_22px_rgba(117,66,138,0.25)] select-none pointer-events-none transition-all"
+                  className="relative z-10 w-auto max-w-full h-auto max-h-[260px] xs:max-h-[285px] sm:max-h-[305px] object-contain object-bottom select-none pointer-events-none transition-all drop-shadow-[0_10px_22px_rgba(117,66,138,0.22)]"
                 />
               </div>
             </div>

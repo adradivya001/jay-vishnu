@@ -11,9 +11,9 @@ export default function Hero() {
           DESKTOP & TABLET HERO (md:block) – 100% UNCHANGED & PRESERVED
           ========================================================================= */}
       <section className="hidden md:flex relative overflow-hidden bg-[#E9DAF9] h-[100dvh] max-h-[100dvh] items-center border-b border-[#D8C2F0] pt-[80px] sm:pt-[84px] lg:pt-[88px] box-border">
-        
+
         {/* Background Image: Doctor on the right with full head and hair visible, slightly reduced size and positioned naturally downward */}
-        <div 
+        <div
           className="absolute inset-0 w-full h-full pointer-events-none select-none bg-no-repeat"
           style={{
             backgroundImage: "url('/images/dr-bharat-vishnu-hero-perfect.jpg')",
@@ -30,9 +30,9 @@ export default function Hero() {
 
         <div className="w-full px-8 lg:px-12 py-4 lg:py-6 relative z-10">
           <div className="grid grid-cols-12 gap-6 lg:gap-8 items-center">
-            
+
             <div className="col-span-8 lg:col-span-7 xl:col-span-6 flex flex-col justify-center text-left">
-              
+
               {/* 1. Welcome Badge */}
               <ScrollReveal direction="down" delay={0.05}>
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-[#D8C2F0] shadow-xs mb-3 sm:mb-4 backdrop-blur-xs">
@@ -108,11 +108,11 @@ export default function Hero() {
           Doctor naturally blended with background without any disalignment or clipping
           ========================================================================= */}
       <section className="md:hidden relative bg-[#E9DAF9] border-b border-[#D8C2F0] overflow-hidden pt-[68px] sm:pt-[76px] pb-6">
-        
+
         {/* UPPER HERO: TEXT ON LEFT (6 COLS), DOCTOR ON RIGHT (6 COLS, UNBOXED & PROMINENT) */}
         <div className="px-4 pt-2 pb-0">
           <div className="grid grid-cols-12 gap-1.5 sm:gap-2 items-end">
-            
+
             {/* LEFT COLUMN: Welcome Badge & Main Heading */}
             <div className="col-span-6 xs:col-span-6 flex flex-col justify-end text-left pr-1 z-10 pb-2">
               {/* Welcome Badge */}
@@ -134,16 +134,16 @@ export default function Hero() {
               </h1>
             </div>
 
-            {/* RIGHT COLUMN: Doctor Portrait Prominently Enlarged, Complete Hair, Head & Stethoscope Visible without Any Cropping */}
+            {/* RIGHT COLUMN: Doctor Portrait Positioned Downward so Complete Hair and Top of Head Are Clearly Visible */}
             <div className="col-span-6 xs:col-span-6 relative flex items-end justify-center overflow-visible">
-              <div className="relative w-full flex items-end justify-center overflow-visible">
+              <div className="relative w-full flex items-end justify-center overflow-visible pt-3 xs:pt-4">
                 {/* Soft natural radial glow behind head & shoulders */}
-                <div className="absolute inset-0 -top-4 bg-[radial-gradient(circle_at_50%_45%,rgba(255,255,255,0.7)_0%,rgba(233,218,249,0)_72%)] pointer-events-none" />
-                
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.7)_0%,rgba(233,218,249,0)_72%)] pointer-events-none" />
+
                 <img
                   src="/images/dr-bharat-vishnu-reddy-headroom.png"
                   alt="Dr. Bharat Vishnu Reddy - Consultant Neurologist"
-                  className="relative z-10 w-auto max-w-full h-auto max-h-[260px] xs:max-h-[285px] sm:max-h-[305px] object-contain object-bottom select-none pointer-events-none transition-all drop-shadow-[0_10px_22px_rgba(117,66,138,0.22)]"
+                  className="relative z-10 w-auto max-w-full h-auto max-h-[260px] xs:max-h-[285px] sm:max-h-[305px] object-contain object-bottom translate-y-1.5 xs:translate-y-2 select-none pointer-events-none transition-all drop-shadow-[0_10px_22px_rgba(117,66,138,0.22)]"
                 />
               </div>
             </div>

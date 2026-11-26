@@ -16,7 +16,7 @@ export default function HospitalLogo({
   return (
     <div className={`flex items-center gap-3 sm:gap-3.5 lg:gap-4 select-none ${className}`}>
       {/* Official Eye & Brain Neuro-Ophthalmic Symbol (Prominent Sizing) */}
-      <div className="relative w-[46px] h-[46px] xs:w-[52px] xs:h-[52px] sm:w-[62px] sm:h-[62px] lg:w-[72px] lg:h-[72px] xl:w-[78px] xl:h-[78px] shrink-0 flex items-center justify-center">
+      <div className="relative w-[34px] h-[34px] xs:w-[38px] xs:h-[38px] sm:w-[58px] sm:h-[58px] lg:w-[72px] lg:h-[72px] xl:w-[78px] xl:h-[78px] shrink-0 flex items-center justify-center">
         <img
           src="/images/logo/official-hospital-symbol.png"
           alt="Jay Vishnu Hospital Symbol"
@@ -29,10 +29,10 @@ export default function HospitalLogo({
       {/* Official Hospital Name: Purple (#800080 / #75147C) matching the emblem symbol */}
       <div className="flex flex-col justify-center min-w-0">
         <span 
-          className={`font-extrabold tracking-[0.02em] sm:tracking-[0.03em] uppercase leading-tight ${
+          className={`font-extrabold tracking-[0.01em] sm:tracking-[0.03em] uppercase leading-tight ${
             isLight 
-              ? 'text-[15px] xs:text-[17px] sm:text-[22px] lg:text-[27px] xl:text-[30px] truncate sm:whitespace-nowrap text-[#800080]' 
-              : 'text-[15px] xs:text-[16px] sm:text-[18px] lg:text-[20px] xl:text-[22px] text-[#800080]'
+              ? 'text-[12px] xs:text-[13px] sm:text-[20px] lg:text-[27px] xl:text-[30px] whitespace-nowrap text-[#800080]' 
+              : 'text-[12px] xs:text-[13px] sm:text-[18px] lg:text-[20px] xl:text-[22px] text-[#800080]'
           }`}
           style={{ 
             fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',

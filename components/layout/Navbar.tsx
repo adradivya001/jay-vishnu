@@ -88,15 +88,15 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 w-full bg-[#E9DAF9] ${
         isScrolled
-          ? 'py-2.5 sm:py-3 shadow-md border-b border-[#D8C2F0]'
-          : 'py-3 sm:py-4 border-b border-transparent'
+          ? 'py-2 sm:py-3 shadow-md border-b border-[#D8C2F0]'
+          : 'py-2.5 sm:py-4 border-b border-transparent'
       }`}
     >
-      <div className="w-full px-3 sm:px-6 lg:px-12">
-        <div className="flex items-center justify-between min-h-[50px] sm:min-h-[64px] lg:min-h-[72px] gap-2 sm:gap-4 lg:gap-6">
+      <div className="w-full px-2.5 sm:px-6 lg:px-12">
+        <div className="flex items-center justify-between min-h-[48px] sm:min-h-[64px] lg:min-h-[72px] gap-1.5 sm:gap-4 lg:gap-6">
           
-          {/* Left: Hospital Logo with WHITE "JAY VISHNU HOSPITAL" text */}
-          <Link href="/" className="flex items-center group shrink min-w-0 mr-1 sm:mr-4 lg:mr-8 xl:mr-10">
+          {/* Left: Hospital Logo with "JAY VISHNU HOSPITAL" text */}
+          <Link href="/" className="flex items-center group shrink min-w-0 mr-1 sm:mr-3 lg:mr-8 xl:mr-10">
             <HospitalLogo variant="light" showSubtitle={false} />
           </Link>
 
@@ -344,10 +344,10 @@ export default function Navbar() {
             </Link>
           </nav>
 
-          {/* Right: Emergency Contact Pill + Primary Action Button (Right Aligned) */}
+          {/* Right: Emergency Contact Pill + Appointment Button + Hamburger Menu */}
           <div className="flex items-center gap-1.5 sm:gap-3 shrink-0 ml-auto">
             
-            {/* Soft Pale-Blue / Teal Emergency Pill */}
+            {/* Soft Pale-Blue / Teal Emergency Pill (large desktop) */}
             <Link
               href="/emergency"
               className="hidden 2xl:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-white/60 bg-white/80 hover:bg-white text-[#087F83] text-xs font-semibold shadow-2xs transition-all"
@@ -357,10 +357,19 @@ export default function Navbar() {
               <span className="font-bold text-[#173B45]">{HOSPITAL_DATA.displayPhone}</span>
             </Link>
 
-            {/* Primary Appointment Button placed prominently on the right with eye-catching blinking glow */}
+            {/* Mobile & Tablet Compact "Book Appointment" CTA button */}
             <Link
               href="/appointment"
-              className="hidden sm:inline-flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-[#087F83] hover:bg-[#06676A] text-white text-xs sm:text-sm font-bold shadow-xs hover:shadow-md transition-all duration-200 group shrink-0 animate-cta-pulse"
+              className="sm:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-[#087F83] hover:bg-[#076B70] text-white text-[10px] font-bold shadow-xs shrink-0 animate-cta-pulse whitespace-nowrap"
+            >
+              <span>Book Appointment</span>
+              <ArrowRight className="w-2.5 h-2.5 shrink-0" />
+            </Link>
+
+            {/* Desktop Primary Appointment Button */}
+            <Link
+              href="/appointment"
+              className="hidden sm:inline-flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-[#087F83] hover:bg-[#076B70] text-white text-xs sm:text-sm font-bold shadow-xs hover:shadow-md transition-all duration-200 group shrink-0 animate-cta-pulse"
             >
               <span>Book Appointment</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
@@ -374,9 +383,9 @@ export default function Navbar() {
               aria-label="Toggle navigation menu"
             >
               {isMobileMenuOpen ? (
-                <X className="w-6 h-6" />
+                <X className="w-5 h-5 sm:w-6 sm:h-6" />
               ) : (
-                <Menu className="w-6 h-6" />
+                <Menu className="w-5 h-5 sm:w-6 sm:h-6" />
               )}
             </button>
           </div>

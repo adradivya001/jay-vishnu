@@ -104,78 +104,85 @@ export default function Hero() {
       </section>
 
       {/* =========================================================================
-          IMAGE-FIRST MOBILE HERO (md:hidden) – SURYA HOSPITAL STYLE
+          MOBILE HERO (md:hidden) – INTEGRATED CENTER DOCTOR BACKGROUND & COMPACT FLOW
           ========================================================================= */}
-      <div className="md:hidden">
+      <section className="md:hidden relative bg-[#E9DAF9] border-b border-[#D8C2F0] overflow-hidden pt-[64px] sm:pt-[72px] pb-6">
         
-        {/* PART 1: HERO SECTION – DOCTOR IMAGE ONLY */}
-        <section className="bg-[#E9DAF9] px-4 pt-[74px] pb-6 flex justify-center items-center">
-          <div className="relative w-full max-w-[340px] aspect-[4/5] max-h-[360px] rounded-3xl overflow-hidden shadow-md border border-[#D8C2F0] bg-gradient-to-b from-[#FAF5FC] via-[#E9DAF9] to-[#D8C2F0]">
-            <img
-              src="/images/dr-bharat-vishnu-hero-perfect.jpg"
-              alt="Dr. Bharat Vishnu Reddy - Jay Vishnu Hospital"
-              className="w-full h-full object-contain"
-              style={{ objectPosition: 'center 40%' }}
-            />
-            {/* Soft subtle bottom vignette gradient */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#75428A]/15 via-transparent to-transparent pointer-events-none" />
+        {/* INTEGRATED CENTER DOCTOR: Compact, centered behind content with natural lavender fade */}
+        <div className="relative w-full h-[220px] xs:h-[240px] flex justify-center items-end overflow-hidden">
+          {/* Subtle radial glow */}
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(255,255,255,0.75)_0%,rgba(233,218,249,0)_70%)] pointer-events-none" />
+
+          {/* Centered Doctor Cutout: Cleanly proportioned, fully visible, not oversized */}
+          <img
+            src="/images/dr-bharat-vishnu-reddy-cutout-raw.png"
+            alt="Dr. Bharat Vishnu Reddy - Jay Vishnu Hospital"
+            className="relative z-10 h-full max-h-[235px] w-auto object-contain object-bottom drop-shadow-[0_8px_18px_rgba(117,66,138,0.2)] select-none pointer-events-none"
+          />
+
+          {/* Smooth bottom blend into content area */}
+          <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#FAF5FC] to-transparent z-20 pointer-events-none" />
+        </div>
+
+        {/* HERO CONTENT: COMPACT & BALANCED (NO HARSH CUTOFFS OR OVERLAPS) */}
+        <div className="relative z-20 bg-[#FAF5FC] px-4 pt-2.5 pb-6 text-center flex flex-col items-center">
+          
+          {/* Welcome Badge */}
+          <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-white border border-[#D8C2F0] shadow-2xs mb-2 backdrop-blur-xs">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#9163A8] animate-pulse" />
+            <span className="text-[10px] font-bold tracking-[0.08em] text-[#087F83] uppercase">
+              WELCOME TO JAY VISHNU HOSPITAL
+            </span>
           </div>
-        </section>
 
-        {/* PART 2: HERO CONTENT – PLACED BELOW THE DOCTOR IMAGE */}
-        <section className="bg-[#FAF5FC] px-5 py-8 border-b border-[#EAE2F3]">
-          <div className="max-w-md mx-auto text-center flex flex-col items-center">
-            
-            {/* Main Heading */}
-            <h1 className="font-serif text-[27px] xs:text-[29px] font-bold leading-[1.18] tracking-tight">
-              <span className="text-[#173B45] block">
-                Expert Care. A Healthier Tomorrow.
-              </span>
-              <span className="text-[#087F83] block mt-1">
-                Your Health Is Our Priority.
-              </span>
-            </h1>
+          {/* Main Heading */}
+          <h1 className="font-serif text-[22px] xs:text-[24px] font-bold leading-[1.2] tracking-tight">
+            <span className="text-[#173B45] block">
+              Expert Care. A Healthier Tomorrow.
+            </span>
+            <span className="text-[#087F83] block mt-0.5">
+              Your Health Is Our Priority.
+            </span>
+          </h1>
 
-            {/* Doctor Information Block */}
-            <div className="mt-4 pb-1 border-b border-[#D8C2F0] inline-block px-4">
-              <h2 className="text-[19px] font-bold text-[#173B45] tracking-tight">
-                Dr. Bharat Vishnu Reddy
-              </h2>
-              <p className="text-[14px] font-semibold text-[#087F83] mt-0.5 tracking-wide">
-                Consultant Neurologist <span className="text-[#9163A8] mx-1">|</span> JAY VISHNU HOSPITAL
-              </p>
-            </div>
-
-            {/* Introductory Description */}
-            <p className="mt-4 text-[15px] text-[#4A5568] leading-[1.65] font-normal px-1">
-              Welcome to JAY VISHNU HOSPITAL, Sai Nagar, Anantapur. Established in 2019, we are committed to providing dedicated neurological consultations and compassionate patient care in a safe and comfortable environment.
+          {/* Doctor Information Capsule */}
+          <div className="mt-2 py-1 px-3 rounded-xl bg-white border border-[#EAE2F3] shadow-2xs inline-block max-w-[95%]">
+            <h2 className="text-[15px] xs:text-[16px] font-bold text-[#173B45] tracking-tight">
+              Dr. Bharat Vishnu Reddy
+            </h2>
+            <p className="text-[12px] font-semibold text-[#087F83] mt-0.5 tracking-wide">
+              Consultant Neurologist <span className="text-[#9163A8] mx-1">|</span> JAY VISHNU HOSPITAL
             </p>
-
-            {/* Appointment CTA Buttons */}
-            <div className="w-full mt-6 space-y-3">
-              {/* Primary Button: Book an Appointment */}
-              <Link
-                href="/appointment"
-                className="w-full h-[50px] rounded-full text-sm font-bold text-white bg-[#087F83] hover:bg-[#076B70] active:scale-[0.98] transition-all flex items-center justify-center gap-2 animate-cta-pulse"
-              >
-                <Calendar className="w-4 h-4 text-white shrink-0" />
-                <span>Book an Appointment</span>
-              </Link>
-
-              {/* Secondary Button: Explore Our Services */}
-              <Link
-                href="/departments"
-                className="w-full h-[50px] rounded-full text-sm font-bold text-[#087F83] hover:text-[#076B70] bg-white active:scale-[0.98] border border-[#087F83] transition-all flex items-center justify-center gap-2 shadow-2xs"
-              >
-                <span>Explore Our Services</span>
-                <ArrowRight className="w-4 h-4 text-[#087F83] shrink-0" />
-              </Link>
-            </div>
-
           </div>
-        </section>
 
-      </div>
+          {/* Introductory Description */}
+          <p className="mt-2.5 text-[13px] xs:text-[14px] text-[#4A5568] leading-[1.5] font-normal px-2 max-w-sm">
+            Welcome to JAY VISHNU HOSPITAL, Sai Nagar, Anantapur. Established in 2019, we are committed to providing dedicated neurological consultations and compassionate patient care in a safe and comfortable environment.
+          </p>
+
+          {/* Appointment CTA Buttons */}
+          <div className="w-full max-w-xs mt-4 space-y-2.5">
+            {/* Primary Button */}
+            <Link
+              href="/appointment"
+              className="w-full h-[46px] rounded-full text-xs xs:text-sm font-bold text-white bg-[#087F83] hover:bg-[#076B70] active:scale-[0.98] transition-all flex items-center justify-center gap-2 animate-cta-pulse"
+            >
+              <Calendar className="w-4 h-4 text-white shrink-0" />
+              <span>Book an Appointment</span>
+            </Link>
+
+            {/* Secondary Button */}
+            <Link
+              href="/departments"
+              className="w-full h-[46px] rounded-full text-xs xs:text-sm font-bold text-[#087F83] hover:text-[#076B70] bg-white active:scale-[0.98] border border-[#087F83] transition-all flex items-center justify-center gap-2 shadow-2xs"
+            >
+              <span>Explore Our Services</span>
+              <ArrowRight className="w-4 h-4 text-[#087F83] shrink-0" />
+            </Link>
+          </div>
+
+        </div>
+      </section>
     </>
   );
 }
